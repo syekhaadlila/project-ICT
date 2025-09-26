@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cullinary encyclopedia - syekha</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <!-- header consist of navigation bar -->
+    <header>
+        <nav class="bg-white w-full border-b border-gray-400 fixed z-100">
+         <div class="max-w-6xl mx-auto px-8">
+            <div class="h-14 flex justify-between items-center">
+                <!-- logo  -->
+                <div class="flex items-center">
+                    <span class="font-bold text-x1 text-indigo-600">Nusapedia</span>
+                </div>
+                <!--navigation link--> 
+                <div class="md:flex space-x-4 hidden">
+                <a href="" class="px-4 py-2 rounded-md text-indigo-600 font-semibold hover:bg-indigo-100 hover:text-indigo-600">home</a>
+                <a href="" class="px-4 py-2 rounded-md text-grey-800 font-medium hover:bg-indigo-50 hover:text-indigo-600">about</a>
+                
+            </div>
+            </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!--title section  -->
+        <section id="title" class="pt-40 pb-10">
+            <div class="max-w-3xl mx-auto text-center px-4 md:px-0">
+                <h1 class="text-5xl font-bold text-indigo-600 mb-4">nusantara cuisine</h1>
+                <p class="text-lg text text-grey-700 ">Indonesia is a food lover's paradise with thousands of traditional dishes.
+                     Every region has its own unique flavors, using locally sourced
+                      spices and cooking techniques passed down through generations.</p>
+
+                <!--search bar using input teks -->
+                <input type="text" name=" search_bar" id="search bars" class="w-125 w3-full border-gray-300 px-4 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 " placeholder="Search for dishes or regions">
+
+                
+            </div>
+        </section>
+    <!-- Cuisine Section -->
+            <section id="cuisine" class="py-10">
+                <div class="max-w-6xl mx-auto px-4 md:px-0">
+                    <h1 class="font-bold text-4x1 text-gray-800 text-center mb-8">Main Cuisine</h1>
+
+                    <!-- Container Card Cuisine -->
+                    <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-6 mb-8">
+                        <!-- Card Item 1 -->
+                         <div class="block bg-white max border border-gray-300 rounded-lg shadow-sm hover:shadow-lg transition duration-300">
+                             <!-- Card Img -->
+                            <img src="img/rendang.jpg" alt="rendang photo" class="rounded-t-lg h-60 w-full object-cover">
+
+                             <!-- Card Body -->
+                              <div class="p-6">
+                                <div class="flex justify-between items-start mb-4">
+                                    <h2 class="text-2xl font-semibold text-gray-800">Rendang</h2>
+                                 <span class="bg-indigo-50 text-indogo-600 px-4 py-1 text-sm rounded-full">West Sumatera</span>
+                                </div>
+                                <span class="bg-red-600 text-white px-4 py-1 text-sm rounded-full ">Spicy Hot</span>
+                                <p class="mt-3 text-gray-600">A rich meat dish slow-cooked in coconut milk and spices until 
+                                    tender and caramelized. Famously crowned as the world's 
+                                    most delicious food.</p>
+                              </div>
+                         </div>
+
+                        <!-- Card Item 2 -->
+                          <div class="block bg-white max-w-sm border border-gray-300 rounded-lg shadow-sm hover:shadow-lg transition duration-300">
+                            <!-- Card Img -->
+                           <img src="img/gudeg.png" alt="gudeg photo" class="rounded-t-lg h-60 w-full object-cover">
+
+                            <!-- Card Body -->
+                             <div class="p-6" >
+                             <div class="flex justify-between items-start mb-4" >
+                                   <h2 class="text-2xl font-semibold text-gray-800">Gudeg</h2>
+                                   <span  class="bg-indigo-50 text-indogo-600 px-4 py-1 text-sm rounded-full">Yogyakarta</span>
+                               </div>
+                               <span class="bg-white text-gray-800 px-4 py-1 text-sm rounded-full border border-gray-600 rounded-lg shadow-sm">Not Spicy</span>
+                               <p  class="mt-3 text-gray-600">A Yogyakarta specialty made from young jackfruit slow-cooked in coconut milk and palm
+                                sugar, creating its signature sweet flavor.</p>
+                             </div>
+                        </div>
+
+                        <!-- Card Item 3 -->
+                        <div class="block bg-white max border border-gray-300 rounded-lg shadow-sm hover:shadow-lg transition duration-300">
+                            <!-- Card Img -->
+                           <img src="img/pempek.jpg" alt="pempek photo" class="rounded-t-lg h-60 w-full object-cover">
+
+                            <!-- Card Body -->
+                             <div class="p-6">
+                               <div class="flex justify-between items-start mb-4">
+                                   <h2 class="text-2xl font-semibold text-gray-800">Pempek</h2>
+                                   <span  class="bg-indigo-50 text-indogo-600 px-4 py-1 text-sm rounded-full">South Sumatera</span>
+                               </div>
+                               <span class="bg-blue-600 text-white px-4 py-1 text-sm rounded-full " >Medium</span>
+                               <p  class="mt-3 text-gray-600">A traditional dish made from fish and sago, served with a signature cuko sauce that&#39;s
+                                delightfully tangy, sweet, and spicy all at once.</p>
+                             </div>
+                        </div>
+
+                        <!-- Card Item 4 -->
+                        <div class="block bg-white max border border-gray-300 rounded-lg shadow-sm hover:shadow-lg transition duration-300">
+                            <!-- Card Img -->
+                           <img src="img/sate-lilit.jpg" alt="sate lilit photo" class="rounded-t-lg h-60 w-full object-cover">
+
+                            <!-- Card Body -->
+                             <div class="p-6">
+                               <div class="flex justify-between items-start mb-4">
+                                   <h2 class="text-2xl font-semibold text-gray-800">Sate Lilit</h2>
+                                   <span  class="bg-indigo-50 text-indogo-600 px-4 py-1 text-sm rounded-full">Bali</span>
+                               </div>
+                               <span class="bg-blue-600 text-white px-4 py-1 text-sm rounded-full ">Medium</span>
+                               <p  class="mt-3 text-gray-600">Authentic Balinese satay made from minced meat blended with grated coconut and aromatic
+                                spices, skillfully wrapped around lemongrass stalks for grilling.</p>
+                             </div>
+                        </div>
+
+                        <!-- Card Item 5 -->
+                        <div class="block bg-white max border border-gray-300 rounded-lg shadow-sm hover:shadow-lg transition duration-300">
+                            <!-- Card Img -->
+                           <img src="img/papeda.jpg" alt="papeda photo" class="rounded-t-lg h-60 w-full object-cover">
+
+                            <!-- Card Body -->
+                             <div class="p-6">
+                               <div class="flex justify-between items-start mb-4">
+                                   <h2 class="text-2xl font-semibold text-gray-800">Papeda</h2>
+                                   <span  class="bg-indigo-50 text-indogo-600 px-4 py-1 text-sm rounded-full">Maluku & Papua</span>
+                               </div>
+                               <span class="bg-white-600 text-gray px-4 py-1 text-sm rounded-full border border-gray-600 rounded-lg shadow-sm">Not Spicy</span>
+                               <p  class="mt-3 text-gray-600">A food made from sago, with a delightfully chewy texture, typically served with fish in
+                                fragrant yellow turmeric broth.</p>
+                             </div>
+                        </div>
+                        
+                        <!-- Card Item 6 -->
+                        <div class="block bg-white max border border-gray-300 rounded-lg shadow-sm hover:shadow-lg transition duration-300">
+                            <!-- Card Img -->
+                           <img src="img/ayam-betutu.jpg" alt="ayam betutu photo" class="rounded-t-lg h-60 w-full object-cover">
+
+                            <!-- Card Body -->
+                             <div class="p-6">
+                               <div class="flex justify-between items-start mb-4">
+                                   <h2 class="text-2xl font-semibold text-gray-800">Ayam Betutu</h2>
+                                   <span  class="bg-indigo-50 text-indogo-600 px-4 py-1 text-sm rounded-full">Bali</span>
+                               </div>
+                               <span class="bg-red-600 text-white px-4 py-1 text-sm rounded-full ">Spicy Hot</span>
+                               <p  class="mt-3 text-gray-600">A whole chicken marinated in traditional Balinese spices, slow-cooked to tender perfection
+                                until the rich flavors fully infuse every bite.</p>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--CTA section-->
+            <section id="cta" class="mb-16">
+                <div  class="max-w-6xl mx-auto py-8 px-16 bg-indigo-600 text-white text-center rounded-xl">
+                    <h1 class="text-2xl font-bold">did you know?</h1>
+                    <p> indonesia has over 30 distintc types of sambal (chili paste)
+                         each unique to its region.and rendang?this iconic
+                         dish can last for weeks without preservatives-thaks to its slow-cooking process and natural spices!</p>
+                </div>
+            </section>
+        </main>
+
+    <footer class="bg-gray-100 text-gray-700 px-6 py-16 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <!--additional information-->
+                <div class="flex justify-between gap-8 md:flex-row">
+                    <!--logo and description-->
+                    <div>
+                        <h1 class="font-bold text-x1 text-indigo-600" >nusapedia</h1>
+                        <p> a digital encyclopedia documenting the curtural richness  of indonesia</p>
+                    </div>
+
+                    <!--about infmation -->
+                    <div>
+                        <h4 >about</h4>
+                        <p>our mission is to preserve and documentthe curtural
+                            wealth of indonesia </p>
+                    </div>
+                </div>
+
+
+                <!--copyright information-->
+                <div>
+                    <p>©2025 nusapedia.</p>
+                    <p>made by syekha  </p>
+                </div>
+        </div>
+    </footer>
+</body>
+</html>
